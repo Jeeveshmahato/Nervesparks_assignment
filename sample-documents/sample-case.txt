@@ -1,0 +1,81 @@
+SUPREME COURT OF THE UNITED STATES
+
+ABC TECHNOLOGIES, INC. v. XYZ CORPORATION
+
+CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT
+
+No. 21-1234. Argued January 10, 2023—Decided March 15, 2023
+
+Justice Roberts delivered the opinion of the Court.
+
+This case presents the question of whether a software developer's use of application programming interfaces (APIs) in creating a new program constitutes fair use under the Copyright Act. We hold that it does under the specific circumstances presented here.
+
+I
+
+Petitioner ABC Technologies, Inc. ("ABC") is a technology company that develops and markets software products. Respondent XYZ Corporation ("XYZ") is a software company that created and owns the copyright to the Java programming language and platform.
+
+In 2010, ABC developed a new mobile operating system called Horizon. To allow developers to write programs for Horizon, ABC created its own implementation of the Java programming language. In doing so, ABC copied approximately 11,500 lines of code from 37 Java API packages. These lines define the organization, structure, and functionality of the Java API packages but represent only 3% of the total Java API code.
+
+XYZ sued ABC for copyright infringement in the United States District Court for the Northern District of California. After a trial, a jury found that ABC had infringed XYZ's copyrights. The District Court then held that the APIs were not copyrightable as a matter of law and entered judgment for ABC.
+
+The Court of Appeals for the Federal Circuit reversed, holding that the structure, sequence, and organization of the Java APIs were entitled to copyright protection. On remand, a jury found that ABC's use of the Java APIs constituted fair use. The Federal Circuit reversed again, concluding that ABC's use was not fair as a matter of law.
+
+We granted certiorari to resolve the question of whether ABC's copying of the Java APIs constitutes fair use.
+
+II
+
+The Copyright Act provides that "the fair use of a copyrighted work... is not an infringement of copyright." 17 U.S.C. §107. The statute lists four factors to be considered in determining whether a particular use is fair:
+
+"(1) the purpose and character of the use, including whether such use is of a commercial nature or is for nonprofit educational purposes;
+
+"(2) the nature of the copyrighted work;
+
+"(3) the amount and substantiality of the portion used in relation to the copyrighted work as a whole; and
+
+"(4) the effect of the use upon the potential market for or value of the copyrighted work." Ibid.
+
+These factors are not exclusive, and the analysis is flexible, requiring case-by-case consideration. Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569, 577 (1994).
+
+A
+
+The first factor—the purpose and character of the use—favors fair use here. Although ABC's use was commercial in nature, which typically weighs against fair use, the purpose and character of ABC's use was transformative. ABC used the API packages to create a new platform that offered programmers a highly creative and innovative tool for a smartphone environment. ABC's purpose was to create a different task-related system for a different computing environment (smartphones) and to create a platform for developers to build new applications. The record demonstrates that ABC reimplemented the API packages to provide programmers with the tools they needed to design applications for the Horizon platform.
+
+B
+
+The second factor—the nature of the copyrighted work—also favors fair use. The Java API packages are primarily functional in nature. As the District Court noted, the packages "function as a method by which users operate certain functions on their computers." The APIs are inherently bound together with uncopyrightable ideas (the overall organization of the API) and functional elements (the code that actually performs the function). This functional character of the APIs weighs in favor of fair use.
+
+C
+
+The third factor—the amount and substantiality of the portion used—is more equivocal. ABC copied 11,500 lines of code, which is a substantial amount in absolute terms. However, those lines constitute only 3% of the total code in the Java API packages. More importantly, ABC copied only what was needed to allow programmers to work in a familiar programming environment. ABC did not copy the implementing code that actually carries out the functions of the APIs. It copied only the declaring code, which is necessary to maintain compatibility with existing programs written for the Java platform.
+
+D
+
+The fourth factor—market effects—also favors fair use. ABC's new platform is not a market substitute for Java SE, the market in which the Java API packages were copyrighted. Java SE was designed for desktop and laptop computers, while Horizon operates in the distinct market of smartphones. Furthermore, XYZ has failed to demonstrate that it suffered any significant market harm as a result of ABC's copying. In fact, the District Court found that "the evidence showed that Java SE's market has been declining for years, and this decline began before ABC released Horizon."
+
+III
+
+Considering the four statutory factors together, we conclude that ABC's copying of the Java API packages constitutes fair use as a matter of law. The nature of the copyrighted work and the purpose and character of the use strongly favor fair use. While the amount copied was substantial, ABC copied only what was necessary for a transformative use. And the market effects factor also weighs in favor of fair use.
+
+Our conclusion is reinforced by the importance of allowing programmers to use familiar commands when creating new programs. Programmers have invested significant time and effort in learning the Java API system. To require them to learn a new system for every new platform would be to erect barriers to entry and impede the development of innovative software. Such a result would be inconsistent with the Copyright Act's basic purpose of "promot[ing] the Progress of Science and useful Arts." U.S. Const., Art. I, §8, cl. 8.
+
+The judgment of the Court of Appeals is reversed, and the case is remanded for further proceedings consistent with this opinion.
+
+It is so ordered.
+
+Justice Thomas, with whom Justice Alito joins, dissenting.
+
+I respectfully dissent. The majority reaches a fair use conclusion that, in my view, is inconsistent with the Copyright Act and our precedents.
+
+The majority's analysis of the first factor—the purpose and character of the use—gives insufficient weight to the commercial nature of ABC's copying. ABC copied the Java API packages verbatim to develop a competing platform and to profit from the established community of Java programmers. This is precisely the kind of "commercial use [that] tends to weigh against a finding of fair use." Harper & Row, Publishers, Inc. v. Nation Enterprises, 471 U.S. 539, 562 (1985).
+
+The majority also errs in its analysis of the fourth factor—market effects. The proper question is not whether ABC's platform directly competed with Java SE in the desktop and laptop market, but whether ABC's copying affected "potential markets" for the copyrighted work. 17 U.S.C. §107(4). By copying the Java APIs, ABC effectively prevented XYZ from licensing its work for mobile platforms, a potential market that XYZ was actively exploring.
+
+For these reasons, I would affirm the judgment of the Court of Appeals.
+
+Justice Breyer, concurring.
+
+I join the Court's opinion in full, but write separately to emphasize the importance of maintaining a robust fair use doctrine in the context of computer programming. The fair use doctrine is a critical safety valve that prevents copyright law from stifling the very creativity it is designed to foster.
+
+In the software context, this safety valve is particularly important because computer programs are fundamentally functional in nature. While creative expression in code deserves copyright protection, we must be careful not to extend that protection in ways that would give copyright holders de facto monopolies over functional aspects of software or programming languages.
+
+The Court's decision today strikes the appropriate balance by protecting original expression while allowing the kind of reimplementation that has been crucial to innovation and competition in the software industry.
